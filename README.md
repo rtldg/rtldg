@@ -11,7 +11,7 @@ bhop:
     - extensions included: srcwrhttp, srcwrjson, closestpos, smbz2, etc..
     - [srcwr_sample_extension](https://github.com/srcwr/srcwrtimer_sample_extension)
     - [srcwr💾 ](https://github.com/srcwr/srcwrfloppy)
-  - wip [zones repo](https://github.com/srcwr/zones)
+  - wip [zones repo](https://github.com/srcwr/zones-cstrike)
   - ✨ [maps-cstrike](https://github.com/srcwr/maps-cstrike) (fastdl.me)
     - [maps-cstrike-more](https://github.com/srcwr/maps-cstrike-more) - sister repo with packed BSP file-lists, entities lumps, original mapnames, and more
     - ~~[cloudflare worker](https://github.com/srcwr/cloudflare-fastdl-worker)~~
